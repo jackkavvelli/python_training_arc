@@ -1,0 +1,11 @@
+# Each line is a pattern Git ignores. A trailing / means a whole folder.
+
+# Python virtual environment: large, specific to this machine, and rebuildable
+.venv/
+
+# Cache files Python creates automatically when code runs
+__pycache__/
+*.pyc
+
+# macOS folder metadata files Finder creates
+.DS_Store
